@@ -1,0 +1,190 @@
+.user-dashboard__hero,
+.user-dashboard__stat-card,
+.user-dashboard__panel,
+.user-dashboard__quick-actions .btn,
+.user-dashboard__recent-order {
+    transition: var(--transition-theme);
+}
+
+.user-dashboard__hero {
+    border: 1px solid var(--border-color);
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.12), rgba(59, 130, 246, 0.08)), var(--surface-card);
+}
+
+.user-dashboard__eyebrow {
+    display: inline-block;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.user-dashboard__title {
+    color: var(--text-primary);
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: -0.04em;
+}
+
+.user-dashboard__subtitle,
+.user-dashboard__clock-label,
+.user-dashboard__meta,
+.user-dashboard__banner-text {
+    color: var(--text-secondary);
+}
+
+.user-dashboard__clock {
+    min-width: 220px;
+    border: 1px solid var(--border-color);
+    background: var(--surface-card);
+}
+
+.user-dashboard__stat-card {
+    border: 1px solid var(--border-color);
+    background: var(--surface-card);
+    box-shadow: var(--shadow-card);
+}
+
+.user-dashboard__stat-card .card-body {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.user-dashboard__stat-icon {
+    width: 3.25rem;
+    height: 3.25rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1rem;
+    color: #fff;
+    font-size: 1.25rem;
+}
+
+.user-dashboard__stat-icon--orders { background: var(--color-primary); }
+.user-dashboard__stat-icon--wishlist { background: var(--color-info); }
+.user-dashboard__stat-icon--cart { background: var(--color-success); }
+.user-dashboard__stat-icon--rewards { background: var(--color-warning); }
+
+.user-dashboard__stat-label {
+    display: block;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-secondary);
+    font-weight: 700;
+}
+
+.user-dashboard__stat-value {
+    display: block;
+    color: var(--text-primary);
+    font-size: 1.75rem;
+    font-weight: 800;
+}
+
+.user-dashboard__banner {
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(99, 102, 241, 0.08));
+    border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.user-dashboard__panel {
+    border: 1px solid var(--border-color);
+    background: var(--surface-card);
+}
+
+.user-dashboard__wishlist-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.user-dashboard__wishlist-card {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-card);
+    background: var(--surface-muted);
+}
+
+.user-dashboard__wishlist-thumb {
+    width: 5rem;
+    height: 5rem;
+    flex: 0 0 auto;
+    object-fit: cover;
+    border-radius: 1rem;
+    border: 1px solid var(--border-color);
+    background: var(--surface-card);
+}
+
+.user-dashboard__wishlist-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.user-dashboard__wishlist-meta {
+    display: inline-block;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.user-dashboard__recent-order {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-card);
+    background: var(--surface-muted);
+}
+
+.user-dashboard__status {
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.user-dashboard__status--pending { background: rgba(245, 158, 11, 0.14); color: #92400e; }
+.user-dashboard__status--processing { background: rgba(59, 130, 246, 0.14); color: #1d4ed8; }
+.user-dashboard__status--shipped { background: rgba(99, 102, 241, 0.14); color: #4338ca; }
+.user-dashboard__status--delivered { background: rgba(16, 185, 129, 0.14); color: #047857; }
+
+.user-dashboard__quick-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.user-dashboard__quick-actions .btn {
+    padding: 1rem;
+    border-radius: var(--radius-card);
+    border-width: 1px;
+}
+
+@media (max-width: 767px) {
+    .user-dashboard__clock {
+        min-width: 100%;
+    }
+
+    .user-dashboard__recent-order {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .user-dashboard__quick-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .user-dashboard__wishlist-card {
+        flex-direction: column;
+    }
+
+    .user-dashboard__wishlist-thumb {
+        width: 100%;
+        height: 12rem;
+    }
+}

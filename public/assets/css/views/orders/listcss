@@ -1,0 +1,9 @@
+.page { max-width: 1000px; margin: 24px auto; padding: 0 16px; font-family: 'Segoe UI', sans-serif; }
+.card { background:#fff; border:1px solid #e5e7eb; border-radius:10px; overflow:auto; }
+table { width:100%; border-collapse:collapse; min-width:760px; }
+th, td { padding:12px; border-bottom:1px solid #f1f5f9; text-align:left; }
+.badge { padding:4px 9px; border-radius:999px; font-size:12px; font-weight:600; }
+.pending { background:#fef3c7; color:#92400e; }
+.processing { background:#dbeafe; color:#1e40af; }
+.shipped { background:#cffafe; color:#155e75; }
+.delivered { background:#dcfce7; color:#166534; }

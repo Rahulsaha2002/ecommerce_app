@@ -1,0 +1,13 @@
+.cart-page__table-wrap,
+.cart-page__summary {
+    background: var(--surface-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+}
+
+.cart-page__qty-form {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}

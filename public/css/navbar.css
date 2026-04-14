@@ -1,0 +1,88 @@
+.user-navbar {
+    backdrop-filter: blur(12px);
+    background: color-mix(in srgb, var(--surface-card) 92%, transparent);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.user-navbar__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--text-primary);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.user-navbar__logo {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.9rem;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-info));
+    color: #fff;
+    font-size: 1.1rem;
+}
+
+.user-navbar .nav-link {
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.user-navbar .nav-link.active,
+.user-navbar .nav-link:hover {
+    color: var(--color-primary);
+}
+
+.user-navbar__counter {
+    min-width: 1.4rem;
+}
+
+.user-navbar__actions {
+    gap: 0.75rem;
+}
+
+.user-navbar__search {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.user-navbar__search .form-control {
+    border-color: var(--border-color);
+    background: var(--surface-card);
+    color: var(--text-primary);
+}
+
+.user-navbar__search .form-control::placeholder {
+    color: var(--text-muted);
+}
+
+.user-navbar__search .btn {
+    white-space: nowrap;
+}
+
+.user-navbar__toggle-theme {
+    border: 1px solid var(--border-color);
+    background: var(--surface-card);
+    color: var(--text-primary);
+}
+
+.user-navbar__logout {
+    background: var(--color-danger);
+    border-color: var(--color-danger);
+}
+
+.user-navbar__logout:hover {
+    background: #dc2626;
+    border-color: #dc2626;
+}
+
+@media (min-width: 992px) {
+    .user-navbar__search {
+        width: min(320px, 32vw);
+        margin-right: 0.75rem;
+    }
+}

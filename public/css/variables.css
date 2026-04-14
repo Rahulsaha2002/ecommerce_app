@@ -1,0 +1,22 @@
+:root {
+    --color-primary: #6366f1;
+    --color-success: #10b981;
+    --color-warning: #f59e0b;
+    --color-danger: #ef4444;
+    --color-info: #3b82f6;
+    --bg-primary: #f8fafc;
+    --bg-secondary: #eef2ff;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --border-color: #dbe4f0;
+    --surface-card: #ffffff;
+    --surface-muted: #f8fafc;
+    --shadow-soft: 0 14px 40px rgba(15, 23, 42, 0.08);
+    --shadow-card: 0 10px 24px rgba(15, 23, 42, 0.06);
+    --radius-card: 12px;
+    --space-1: 0.5rem;
+    --space-2: 1rem;
+    --space-3: 1.5rem;
+    --space-4: 2rem;
+    --transition-theme: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}

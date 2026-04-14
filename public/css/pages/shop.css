@@ -1,0 +1,26 @@
+.shop-page__hero,
+.shop-page__product-card,
+.shop-page__feature-card,
+.shop-page__cta {
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+}
+
+.shop-page__hero {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.14), rgba(59, 130, 246, 0.10));
+}
+
+.shop-page__product-card {
+    background: var(--surface-card);
+}
+
+.shop-page__thumb {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    width: 100%;
+}
+
+.shop-page__cta {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.16), rgba(16, 185, 129, 0.12));
+}

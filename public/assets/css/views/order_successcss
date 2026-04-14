@@ -1,0 +1,8 @@
+.page { max-width: 900px; margin: 24px auto; padding: 0 16px; font-family: 'Segoe UI', sans-serif; }
+.card { background:#fff; border:1px solid #e5e7eb; border-radius:10px; padding:18px; }
+.ok { color:#166534; background:#dcfce7; padding:10px 12px; border-radius:8px; margin-bottom:14px; }
+.table { width:100%; border-collapse:collapse; }
+.table th, .table td { border-bottom:1px solid #f1f5f9; padding:10px 8px; text-align:left; }
+.actions { margin-top:14px; display:flex; gap:8px; flex-wrap:wrap; }
+.btn { display:inline-block; padding:9px 14px; border-radius:8px; text-decoration:none; border:1px solid #d1d5db; color:#111827; }
+.btn-primary { background:#0ea5e9; border-color:#0ea5e9; color:#fff; }

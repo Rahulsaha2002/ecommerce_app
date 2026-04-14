@@ -1,0 +1,100 @@
+.user-profile-page {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--bg-primary), var(--bg-surface));
+    padding: 2rem 1rem;
+}
+
+.profile-shell {
+    width: min(100%, 920px);
+    margin: 0 auto;
+}
+
+.profile-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.profile-head h1 {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.profile-link {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.profile-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem;
+    box-shadow: var(--shadow);
+}
+
+.profile-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.95rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.profile-row:last-of-type {
+    border-bottom: 0;
+}
+
+.profile-label {
+    color: var(--text-muted);
+    font-size: 0.86rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.profile-value {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.btn-soft,
+.btn-primary {
+    padding: 0.65rem 1rem;
+    border-radius: var(--radius);
+    font-weight: 600;
+}
+
+.btn-soft {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #fff;
+}
+
+@media (max-width: 640px) {
+    .profile-head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .profile-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

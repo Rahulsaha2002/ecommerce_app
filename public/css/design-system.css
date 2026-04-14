@@ -1,0 +1,25 @@
+body {
+    font-family: Inter, Poppins, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.card,
+.user-navbar,
+.user-footer,
+.user-dashboard__stat-card,
+.user-page-card {
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+}
+
+.card:hover,
+.user-dashboard__stat-card:hover,
+.user-page-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-soft);
+}
+
+.user-accent-primary { color: var(--color-primary); }
+.user-accent-success { color: var(--color-success); }
+.user-accent-warning { color: var(--color-warning); }
+.user-accent-danger { color: var(--color-danger); }
+.user-accent-info { color: var(--color-info); }

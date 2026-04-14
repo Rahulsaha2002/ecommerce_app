@@ -1,0 +1,15 @@
+.orders-page__toolbar,
+.orders-page__card {
+    background: var(--surface-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-card);
+}
+
+.orders-page__toolbar {
+    padding: 1rem;
+}
+
+.orders-page__card {
+    padding: 1rem 1.25rem;
+    box-shadow: var(--shadow-card);
+}

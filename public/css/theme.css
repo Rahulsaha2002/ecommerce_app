@@ -1,0 +1,54 @@
+html,
+body,
+.navbar,
+.card,
+footer,
+main,
+.btn,
+.form-control,
+.form-select,
+.alert {
+    transition: var(--transition-theme);
+}
+
+:root,
+[data-theme="light"] {
+    --bg-primary: #f8fafc;
+    --bg-secondary: #eef2ff;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --border-color: #dbe4f0;
+    --surface-card: #ffffff;
+    --surface-muted: #f8fafc;
+}
+
+[data-theme="dark"] {
+    --bg-primary: #1e293b;
+    --bg-secondary: #0f172a;
+    --text-primary: #e2e8f0;
+    --text-secondary: #cbd5e1;
+    --border-color: #334155;
+    --surface-card: #172033;
+    --surface-muted: #0f172a;
+}
+
+body {
+    background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+    color: var(--text-primary);
+}
+
+body.dark-mode .bg-light,
+[data-theme="dark"] .bg-light {
+    background-color: var(--surface-card) !important;
+    color: var(--text-primary) !important;
+}
+
+body.dark-mode .text-dark,
+[data-theme="dark"] .text-dark {
+    color: var(--text-primary) !important;
+}
+
+body.dark-mode .border,
+[data-theme="dark"] .border {
+    border-color: var(--border-color) !important;
+}
